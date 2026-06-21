@@ -92,8 +92,8 @@ const PdfReportModule = (function() {
     }
 
     function formatCurrency(val) {
-        if (!val) return '₹0.00';
-        return '₹' + val.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        if (!val) return 'Rs. 0.00';
+        return 'Rs. ' + val.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
 
     // ── PDF Generation Logic ──────────────────────────────────────────────────
